@@ -16,8 +16,7 @@ Les motifs conceptuels ("Design Patterns") ont été classés en 3 catégories p
 ## Création/construction
 
 Ces motifs se préoccupent de régler des problèmes liés à la création ou l’instanciation des objets. 
-* Factory Method
-* Abstract Factory 
+* [Factory Method et Abstract Factory](https://github.com/ExemplesDev/ExemplesDesignPatterns/wiki/Factory-et-abstract-factory) 
 * Builder
 * Prototype et Singleton
 
@@ -47,3 +46,5 @@ Ces motifs ont pour sujet principal l’organisation de la  collaboration des ob
 * Strategy
 * Template Method
 * Visitor
+
+![800px-augstmatthornschnee](https://user-images.githubusercontent.com/34059576/34515119-f3c34982-f070-11e7-9d7c-4c89f19057f3.jpg)
